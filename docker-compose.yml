@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  polymarket-bot:
+    build: .
+    ports:
+      - "10000:80"
+    volumes:
+      - ./user.json:/var/www/html/user.json
+      - ./error.log:/var/www/html/error.log
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+    restart: unless-stopped

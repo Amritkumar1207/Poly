@@ -1,0 +1,14 @@
+{
+    "name": "polymarket/telegram-bot",
+    "description": "Telegram Bot for Polymarket Integration",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
